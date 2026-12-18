@@ -94,7 +94,7 @@
 
   /* Barra in basso */
   nav { position: fixed; left: 16px; right: 16px; bottom: calc(10px + env(safe-area-inset-bottom)); background: var(--barra); backdrop-filter: saturate(180%) blur(22px); -webkit-backdrop-filter: saturate(180%) blur(22px); box-shadow: 0 10px 30px rgba(60,35,20,.15); border-radius: 26px; display: flex; padding: 6px; z-index: 5; }
-  nav button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 12px; font-weight: 600; color: var(--secondario); padding: 8px 0; border-radius: 20px; position: relative; transition: background .2s, color .2s; }
+  nav button, nav a { flex: 1; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 12px; font-weight: 600; color: var(--secondario); padding: 8px 0; border-radius: 20px; position: relative; transition: background .2s, color .2s; }
   nav button.attiva { color: var(--marrone); background: var(--marrone-chiaro); }
   .contatore { position: absolute; top: 4px; left: calc(50% + 10px); background: var(--ambra); color: #fff; font-size: 11px; font-weight: 700; min-width: 18px; height: 18px; border-radius: 9px; display: grid; place-items: center; padding: 0 5px; }
 
@@ -195,6 +195,11 @@
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>
     Fatti
   </button>
+  <!-- Ordini pagati sul sito: si aprono nel gestionale (con le notifiche) -->
+  <a href="https://gestionale.pastateranaigra.it/da-preparare" target="_blank" rel="noopener">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+    Dal sito
+  </a>
 </nav>
 
 <div class="velo" id="velo"></div>
